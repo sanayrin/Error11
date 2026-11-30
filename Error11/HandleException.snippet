@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<CodeSnippets xmlns="http:schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+	<CodeSnippet Format="1.0.0">
+		<Header>
+			<Title> HandleException </Title>
+		</Header>
+		<Code Language="CSharp">
+			<![CDATA[  public void HandleException(Exception ex)
+    {
+        string log = $"[{DateTime.Now}] Ошибка: {ex.Message}";
+        _errorLog.Add(log);
+        Notify(log);
+    }
+]]>
+		</Code>
+	</CodeSnippet>
+</CodeSnippets>
